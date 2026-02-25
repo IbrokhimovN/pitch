@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BuildGo - Pitch Deck</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            overflow: hidden; /* Prevent scrolling */
+        }
+        
+        .slide {
+            display: none;
+            opacity: 0;
+            transition: opacity 0.5s ease-in-out;
+        }
+        
+        .slide.active {
+            display: flex;
+            opacity: 1;
+        }
+        
+        .bg-brand-blue { background-color: #1e3a8a; } /* to'q ko'k */
+        .text-brand-blue { color: #1e3a8a; }
+        .bg-brand-orange { background-color: #f97316; } /* to'q sariq */
+        .text-brand-orange { color: #f97316; }
+        
+        /* Pattern background for cover */
+        .bg-pattern {
+            background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+    </style>
+</head>
+<body class="h-screen w-screen flex flex-col relative">
+
+    <!-- Progress Bar -->
+    <div class="h-1 w-full bg-gray-200 fixed top-0 z-50">
+        <div id="progress-bar" class="h-full bg-brand-orange transition-all duration-300" style="width: 10%;"></div>
+    </div>
+
+    <!-- Slides Container -->
+    <div id="presentation" class="flex-1 w-full h-full relative">
+
+        <!-- Slide 1: Cover -->
+        <div class="slide active flex-col justify-center items-center h-full w-full bg-brand-blue text-white relative overflow-hidden text-center px-4">
+            <div class="absolute inset-0 opacity-10 bg-pattern"></div>
+            <div class="z-10 flex items-center justify-center mb-6">
+                
+                <h1 class="text-7xl font-extrabold tracking-tight">Build<span class="text-brand-orange">Go</span></h1>
+            </div>
+            <h2 class="text-3xl font-light mb-8 z-10 text-gray-200">Qurilish mollari bir qadamda. To'g'ridan-to'g'ri uyingizga.</h2>
+        
+        </div>
+
+        <!-- Slide 2: Problem -->
+        <div class="slide flex-col justify-center items-center h-full w-full bg-white px-10 relative">
+            <div class="absolute top-10 left-10 2xl:left-20 text-brand-blue font-bold text-xl">BuildGo</div>
+            <div class="w-full max-w-[1400px]">
+                <h2 class="text-5xl font-bold text-gray-800 mb-12 border-l-8 border-brand-orange pl-6">Bozordagi Muammolar</h2>
+                <div class="grid grid-cols-3 gap-8 w-full">
+                    <div class="bg-gray-50 p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                        <div class="text-red-500 text-4xl mb-6"><i class="fa-regular fa-clock"></i></div>
+                        <h3 class="text-2xl font-semibold mb-3">Vaqt Sarfi</h3>
+                        <p class="text-gray-600 leading-relaxed">Xaridorlar qurilish mollarini qidirish, bozor aylanib narx solishtirish uchun soatlab va kunlab vaqt yo'qotadi.</p>
+                    </div>
+                    <div class="bg-gray-50 p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                        <div class="text-red-500 text-4xl mb-6"><i class="fa-solid fa-tags"></i></div>
+                        <h3 class="text-2xl font-semibold mb-3">Shaffof Emaslik</h3>
+                        <p class="text-gray-600 leading-relaxed">Bir xil mahsulot turli do'konlarda har xil narxlanadi. Aniq, ishonchli narx-navo bazasi mavjud emas.</p>
+                    </div>
+                    <div class="bg-gray-50 p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                        <div class="text-red-500 text-4xl mb-6"><i class="fa-solid fa-truck-fast"></i></div>
+                        <h3 class="text-2xl font-semibold mb-3">Logistika Mashaqqati</h3>
+                        <p class="text-gray-600 leading-relaxed">Katta hajmdagi mollarni topish, kelishish va obyektgacha xavfsiz yetkazib berish jarayoni murakkab.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Solution -->
+        <div class="slide flex-col justify-center items-center h-full w-full bg-gray-50 px-10 relative">
+            <div class="absolute top-10 left-10 2xl:left-20 text-brand-blue font-bold text-xl">BuildGo</div>
+            <div class="w-full max-w-[1400px]">
+                <h2 class="text-5xl font-bold text-gray-800 mb-6 border-l-8 border-brand-orange pl-6">Bizning Yechim</h2>
+                <p class="text-2xl text-gray-600 mb-12 max-w-4xl">Xaridorlar va sifatli qurilish mollari sotuvchilarini birlashtiruvchi zamonaviy B2C marketplace platformasi.</p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 w-full items-center">
+                    <div class="space-y-8">
+                        <div class="flex items-start">
+                            <div class="bg-brand-blue text-white w-12 h-12 rounded-full flex items-center justify-center text-xl shrink-0 mt-1"><i class="fa-solid fa-mobile-screen"></i></div>
+                            <div class="ml-6">
+                                <h4 class="text-2xl font-bold text-gray-800">Onlayn Xarid</h4>
+                                <p class="text-gray-600 mt-2 text-lg">Uydan chiqmasdan barcha kerakli materiallarni topish va buyurtma berish.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-brand-blue text-white w-12 h-12 rounded-full flex items-center justify-center text-xl shrink-0 mt-1"><i class="fa-solid fa-code-compare"></i></div>
+                            <div class="ml-6">
+                                <h4 class="text-2xl font-bold text-gray-800">Narxlarni Solishtirish</h4>
+                                <p class="text-gray-600 mt-2 text-lg">Bir nechta yetkazib beruvchilarning narxlarini bir zumda ko'rish va eng maqbulini tanlash.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-brand-blue text-white w-12 h-12 rounded-full flex items-center justify-center text-xl shrink-0 mt-1"><i class="fa-solid fa-box-open"></i></div>
+                            <div class="ml-6">
+                                <h4 class="text-2xl font-bold text-gray-800">To'g'ridan-to'g'ri Yetkazib Berish</h4>
+                                <p class="text-gray-600 mt-2 text-lg">Platforma orqali buyurtma qilingan mollar to'g'ridan-to'g'ri do'konlarning o'z logistikasi orqali obyektgacha yetkaziladi.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white p-4 rounded-2xl shadow-xl border border-gray-100 flex items-center justify-center h-80 relative overflow-hidden max-w-2xl mx-auto w-full">
+                        <div class="absolute inset-0 bg-gray-100 flex flex-col">
+                            <!-- Mockup of app -->
+                            <div class="bg-brand-blue p-3 text-white flex justify-between items-center">
+                                <span class="font-bold">BuildGo</span>
+                                <i class="fa-solid fa-bars"></i>
+                            </div>
+                            <div class="p-4 bg-white flex-1">
+                                <div class="h-8 bg-gray-200 rounded-full w-full mb-4 flex items-center px-3"><i class="fa-solid fa-search text-gray-400"></i></div>
+                                <div class="grid grid-cols-2 gap-2">
+                                    <div class="bg-gray-100 h-24 rounded-lg flex flex-col justify-end p-2"><div class="h-3 w-1/2 bg-gray-300 rounded mb-1"></div><div class="h-3 w-3/4 bg-gray-400 rounded"></div></div>
+                                    <div class="bg-gray-100 h-24 rounded-lg flex flex-col justify-end p-2"><div class="h-3 w-1/2 bg-gray-300 rounded mb-1"></div><div class="h-3 w-3/4 bg-gray-400 rounded"></div></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: Market -->
+        <div class="slide flex-col justify-center items-center h-full w-full bg-white px-10 relative">
+            <div class="absolute top-10 left-10 2xl:left-20 text-brand-blue font-bold text-xl">BuildGo</div>
+            <div class="w-full max-w-[1400px]">
+                <h2 class="text-5xl font-bold text-gray-800 mb-12 border-l-8 border-brand-orange pl-6">Bozor Hajmi va Imkoniyatlar</h2>
+                
+                <div class="flex flex-row gap-12 w-full items-center">
+                    <div class="flex-1 space-y-6">
+                        <p class="text-xl text-gray-600 leading-relaxed">O'zbekistonda qurilish va ko'chmas mulk bozori jadal o'smoqda. Yangi qurilgan uylarni ta'mirlash (remont) va yakka tartibdagi uy-joylar qurilishi aholining asosiy xarajatlaridan biridir.</p>
+                        <div class="bg-blue-50 border-l-4 border-brand-blue p-6 rounded-r-lg">
+                            <p class="text-lg text-gray-800 font-semibold">"E-commerce (elektron tijorat) barcha sohalarga kirib bormoqda, ammo qurilish mollari savdosida hali ham an'anaviy bozorlar dominantlik qilmoqda. Bu biz uchun yirik bo'shliq!"</p>
+                        </div>
+                    </div>
+                    
+                    <div class="w-1/3 flex flex-col gap-6">
+                        <div class="bg-white shadow-lg rounded-xl p-8 text-center border-b-4 border-brand-orange">
+                            <h3 class="text-5xl font-extrabold text-brand-blue mb-2">~8%</h3>
+                            <p class="text-gray-500 font-medium text-lg">Yillik barqaror o'sish sur'ati</p>
+                        </div>
+                        <div class="bg-white shadow-lg rounded-xl p-8 text-center border-b-4 border-brand-blue">
+                            <h3 class="text-5xl font-extrabold text-brand-orange mb-2">B2C</h3>
+                            <p class="text-gray-500 font-medium text-lg">To'g'ridan-to'g'ri iste'molchiga</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: Business Model -->
+        <div class="slide flex-col justify-center items-center h-full w-full bg-gray-900 text-white px-10 relative">
+            <div class="absolute top-10 left-10 2xl:left-20 text-white font-bold text-xl">BuildGo</div>
+            <div class="w-full max-w-[1400px]">
+                <h2 class="text-5xl font-bold mb-12 border-l-8 border-brand-orange pl-6">Biznes Model (Bosqichma-bosqich)</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 w-full">
+                    <!-- Phase 1: Premium -->
+                    <div class="bg-gray-800 p-8 rounded-2xl border-t-4 border-brand-orange hover:bg-gray-750 transition duration-300 relative">
+                        <div class="absolute -top-3 right-4 bg-brand-orange text-white text-xs font-bold px-3 py-1 rounded-full uppercase">Hozirgi bosqich</div>
+                        <div class="text-brand-orange text-4xl mb-6 mt-2"><i class="fa-solid fa-crown"></i></div>
+                        <h3 class="text-2xl font-bold mb-4">Premium Joylashuv</h3>
+                        <p class="text-gray-400 text-lg mb-4">Sotuvchilar o'z do'konlari yoki mahsulotlarini TOP qatorlarga olib chiqish uchun to'laydigan reklama obunasi.</p>
+                        <div class="bg-gray-900 rounded-lg p-3 text-sm border border-gray-700">
+                            <span class="text-brand-orange font-bold">Narxlanish:</span> Kunlik (~15,000 UZS) yoki Oylik arzonlashtirilgan paketlar.
+                        </div>
+                    </div>
+                    
+                    <!-- Phase 2: Commission -->
+                    <div class="bg-gray-800 p-8 rounded-2xl border-t-4 border-blue-500 hover:bg-gray-750 transition duration-300 relative">
+                        <div class="absolute -top-3 right-4 bg-blue-500 text-white text-xs font-bold px-3 py-1 rounded-full uppercase">+2 oydan so'ng</div>
+                        <div class="text-blue-500 text-4xl mb-6 mt-2"><i class="fa-solid fa-percent"></i></div>
+                        <h3 class="text-2xl font-bold mb-4">Tranzaksiya Komissiyasi</h3>
+                        <p class="text-gray-400 text-lg mb-4">Maqsadimiz oyiga 20+ yangi do'konlarni jalb qilish. Ular platformaga o'rgangach, har bir muvaffaqiyatli sotuvdan komissiya (2-5%) olinadi.</p>
+                    </div>
+                    
+                    <!-- Phase 3: Logistics -->
+                    <div class="bg-gray-800 p-8 rounded-2xl border-t-4 border-gray-500 hover:bg-gray-750 transition duration-300 relative opacity-80">
+                        <div class="absolute -top-3 right-4 bg-gray-500 text-white text-xs font-bold px-3 py-1 rounded-full uppercase">Kelajak rejasi</div>
+                        <div class="text-gray-400 text-4xl mb-6 mt-2"><i class="fa-solid fa-truck"></i></div>
+                        <h3 class="text-2xl font-bold mb-4">Markazlashgan Logistika</h3>
+                        <p class="text-gray-400 text-lg">Platforma hajmi kengaygach, BuildGo'ning shaxsiy yoki hamkor logistika xizmati orqali qadoqlash va yetkazib berishdan qo'shimcha daromad.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: Competitive Advantage -->
+        <div class="slide flex-col justify-center items-center h-full w-full bg-white px-10 relative">
+            <div class="absolute top-10 left-10 2xl:left-20 text-brand-blue font-bold text-xl">BuildGo</div>
+            <div class="w-full max-w-[1400px]">
+                <h2 class="text-5xl font-bold text-gray-800 mb-12 border-l-8 border-brand-orange pl-6">Raqobatdagi Ustunlik</h2>
+                
+                <div class="bg-gray-50 rounded-2xl p-8 w-full shadow-sm border border-gray-200">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="border-b-2 border-gray-200">
+                                <th class="py-4 px-6 text-xl text-gray-600 font-semibold w-1/3">Xususiyat</th>
+                                <th class="py-4 px-6 text-xl font-bold text-brand-blue bg-blue-50 rounded-t-lg w-1/3">BuildGo</th>
+                                <th class="py-4 px-6 text-xl text-gray-500 font-semibold w-1/3">An'anaviy Bozor / Umumiy Marketpleys</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b border-gray-100">
+                                <td class="py-5 px-6 font-medium text-gray-700">Soha bo'yicha ixtisoslashuv</td>
+                                <td class="py-5 px-6 bg-blue-50 text-green-600 font-bold"><i class="fa-solid fa-check mr-2"></i>100% Qurilish</td>
+                                <td class="py-5 px-6 text-red-500"><i class="fa-solid fa-xmark mr-2"></i>Aralash / Yo'q</td>
+                            </tr>
+                            <tr class="border-b border-gray-100">
+                                <td class="py-5 px-6 font-medium text-gray-700">Narxlarni solishtirish</td>
+                                <td class="py-5 px-6 bg-blue-50 text-green-600 font-bold"><i class="fa-solid fa-check mr-2"></i>Avtomatlashtirilgan</td>
+                                <td class="py-5 px-6 text-red-500"><i class="fa-solid fa-xmark mr-2"></i>Qiyin / Soatlab vaqt</td>
+                            </tr>
+                            <tr class="border-b border-gray-100">
+                                <td class="py-5 px-6 font-medium text-gray-700">Logistika tezligi</td>
+                                <td class="py-5 px-6 bg-blue-50 text-green-600 font-bold"><i class="fa-solid fa-check mr-2"></i>Do'kondan to'g'ridan-to'g'ri</td>
+                                <td class="py-5 px-6 text-red-500"><i class="fa-solid fa-xmark mr-2"></i>Kechikishlar ko'p</td>
+                            </tr>
+                            <tr>
+                                <td class="py-5 px-6 font-medium text-gray-700">Ish vaqti</td>
+                                <td class="py-5 px-6 bg-blue-50 text-green-600 font-bold rounded-b-lg"><i class="fa-solid fa-check mr-2"></i>24/7 Onlayn</td>
+                                <td class="py-5 px-6 text-orange-500"><i class="fa-solid fa-triangle-exclamation mr-2"></i>Faqat kunduzi</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 7: Current Status -->
+        <div class="slide flex-col justify-center items-center h-full w-full bg-white px-10 relative">
+            <div class="absolute top-10 left-10 2xl:left-20 text-brand-blue font-bold text-xl">BuildGo</div>
+            <div class="w-full max-w-[1400px]">
+                <h2 class="text-5xl font-bold text-gray-800 mb-12 border-l-8 border-brand-orange pl-6 z-10">Loyiha Holati (Traction)</h2>
+                
+                <div class="w-full z-10 bg-gray-50 p-10 rounded-2xl shadow-sm border border-gray-100">
+                    <ul class="space-y-6 text-2xl text-gray-700">
+                        <li class="flex items-center"><i class="fa-solid fa-circle-check text-green-500 mr-6 text-3xl"></i> G'oya va biznes arxitektura to'liq shakllangan.</li>
+                        <li class="flex items-center"><i class="fa-solid fa-spinner text-blue-500 mr-6 text-3xl animate-spin"></i> Brending va dizayn ustida ishlanmoqda (Tasdiqlash jarayonida).</li>
+                        <li class="flex items-center"><i class="fa-solid fa-circle-check text-green-500 mr-6 text-3xl"></i> <strong>MVP (Minimal ishlovchi mahsulot) muvaffaqiyatli ishga tushirilgan.</strong></li>
+                        <li class="flex items-center"><i class="fa-solid fa-spinner text-brand-orange mr-6 text-3xl animate-spin"></i> Dastlabki ta'minotchilar va xaridorlarni jalb qilish jarayoni boshlangan.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 8: Team -->
+        <div class="slide flex-col justify-center items-center h-full w-full bg-white px-10 relative">
+            <div class="absolute top-10 left-10 2xl:left-20 text-brand-blue font-bold text-xl">BuildGo</div>
+            <div class="w-full max-w-[1400px]">
+                <h2 class="text-5xl font-bold text-gray-800 mb-12 border-l-8 border-brand-orange pl-6">Bizning Jamoa</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 w-full mx-auto">
+                    <!-- Team Member 1 -->
+                    <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100 text-center hover:shadow-xl transition duration-300">
+                        <img src="images/Numonjon.jpg" alt="Asoschi rasmi" class="w-32 h-32 rounded-full mx-auto mb-6 object-cover shadow-lg border-4 border-white bg-white">
+                        <h3 class="text-2xl font-bold text-gray-800">Numonjon Ibrohimov</h3>
+                        <p class="text-brand-orange font-bold mb-4 tracking-wide uppercase text-sm">Asoschi, CEO va Dasturchi</p>
+                        <p class="text-gray-600 leading-relaxed text-lg">Loyihaning strategik rivojlanishi, biznes jarayonlari va sotuvchilar bilan ishlash uchun javobgar. Shu bilan birga, platformaning dasturiy arxitekturasini ishlab chiqishda bevosita ishtirok etadi.</p>
+                    </div>
+                    
+                    <!-- Team Member 2 -->
+                    <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100 text-center hover:shadow-xl transition duration-300">
+                        <img src="images/Sanjar.jpg" alt="CTO rasmi" class="w-32 h-32 rounded-full mx-auto mb-6 object-cover shadow-lg border-4 border-white bg-white">
+                        <h3 class="text-2xl font-bold text-gray-800">Sanjar Samadov</h3>
+                        <p class="text-brand-orange font-bold mb-4 tracking-wide uppercase text-sm">Texnik Hamasoschi (CTO) / Dasturchi</p>
+                        <p class="text-gray-600 leading-relaxed text-lg">Platformaning kod bazasi, interfeysi (UI/UX) va texnik barqarorligini yaratish bo'yicha kuchli mutaxassis. Tizim tezligi va xavfsizligiga to'liq javobgar.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 9: Financial Projections -->
+        <div class="slide flex-col justify-center items-center h-full w-full bg-gray-50 px-10 relative">
+            <div class="absolute top-10 left-10 2xl:left-20 text-brand-blue font-bold text-xl">BuildGo</div>
+            <div class="w-full max-w-[1400px]">
+                <h2 class="text-5xl font-bold text-gray-800 mb-12 border-l-8 border-brand-orange pl-6">Moliyaviy Maqsadlar (6 Oylik)</h2>
+                
+                <div class="grid grid-cols-2 gap-12 w-full items-center">
+                    <div class="space-y-8">
+                        <p class="text-xl text-gray-600 leading-relaxed">Jalb qilinayotgan sarmoya loyihaning dastlabki <strong>6 oylik "runway"</strong> (operatsion xarajatlar va o'sish) ni to'liq qoplaydi. Bu vaqt ichida biz quyidagi raqamlarga erishamiz:</p>
+                        
+                        <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm flex items-center">
+                            <div class="bg-blue-100 text-brand-blue w-16 h-16 rounded-lg flex items-center justify-center text-3xl mr-6"><i class="fa-solid fa-users"></i></div>
+                            <div>
+                                <h4 class="text-3xl font-bold text-gray-800">3,000+</h4>
+                                <p class="text-gray-500 font-medium">Faol xaridorlar (MAU)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm flex items-center">
+                            <div class="bg-orange-100 text-brand-orange w-16 h-16 rounded-lg flex items-center justify-center text-3xl mr-6"><i class="fa-solid fa-store"></i></div>
+                            <div>
+                                <h4 class="text-3xl font-bold text-gray-800">50+</h4>
+                                <p class="text-gray-500 font-medium">Platformaga ulangan do'konlar</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-brand-blue text-white rounded-2xl p-10 shadow-xl relative overflow-hidden">
+                        <div class="absolute inset-0 opacity-10 bg-pattern"></div>
+                        <div class="z-10 relative">
+                            <h3 class="text-2xl font-light mb-2">Kutilayotgan oylik daromad</h3>
+                            <p class="text-sm text-blue-200 mb-8 uppercase tracking-widest">Monthly Recurring Revenue (MRR)</p>
+                            <h2 class="text-7xl font-extrabold text-brand-orange mb-8">$5,000</h2>
+                            
+                            <!-- <div class="space-y-4 border-t border-blue-800 pt-6">
+                                <div class="flex justify-between items-center">
+                                    <span class="text-blue-200">Bitta mijozni jalb qilish narxi (CAC):</span>
+                                    <span class="font-bold text-xl">~$2.50</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-blue-200">Mijozning umrboqiy qiymati (LTV):</span>
+                                    <span class="font-bold text-xl text-green-400">~$35.00</span>
+                                </div>
+                            </div> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 10: The Ask (Investment) -->
+        <div class="slide flex-col justify-center items-center h-full w-full bg-brand-blue text-white px-10 relative overflow-hidden">
+            <div class="absolute inset-0 opacity-10 bg-pattern"></div>
+            <!-- <div class="absolute top-10 left-10 2xl:left-20 text-white font-bold text-xl"><i class="fa-solid fa-helmet-safety text-brand-orange mr-2"></i>BuildGo</div> -->
+            <div class="w-full max-w-[1400px] z-10">
+                <h2 class="text-5xl font-bold mb-12 border-l-8 border-brand-orange pl-6">Investitsiya So'rovi</h2>
+                
+                <div class="grid grid-cols-2 gap-12 w-full items-center">
+                    <!-- Left: The Amount & Split -->
+                    <div class="space-y-8">
+                        <div class="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 text-center shadow-xl">
+                            <p class="text-xl text-blue-200 uppercase tracking-widest mb-2">Kerakli Sarmoya</p>
+                            <h3 class="text-7xl font-extrabold text-brand-orange mb-6">$50,000</h3>
+                            
+                            <!-- Valuation and Equity Info -->
+                            <div class="flex justify-center gap-8 border-t border-white/20 pt-6 mt-2">
+                                <div class="text-center">
+                                    <p class="text-sm text-gray-300 uppercase tracking-wide mb-1">Taklif etilayotgan ulush</p>
+                                    <p class="text-3xl font-bold text-white">10%</p>
+                                </div>
+                                <div class="w-px bg-white/20"></div>
+                                <div class="text-center">
+                                    <p class="text-sm text-gray-300 uppercase tracking-wide mb-1">Loyiha Bahosi (Valuation)</p>
+                                    <p class="text-3xl font-bold text-white">$500,000</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-white/5 p-6 rounded-2xl border border-white/10 shadow-lg">
+                            <h4 class="text-xl font-semibold mb-6 text-white">Mablag'lar taqsimoti:</h4>
+                            
+                            <!-- Progress bar 1: Development -->
+                            <div class="mb-6">
+                                <div class="flex justify-between text-sm mb-2">
+                                    <span class="text-blue-100 font-medium">Ilovani Rivojlantirish (Texnologiya)</span>
+                                    <span class="font-bold text-white">60% ($30K)</span>
+                                </div>
+                                <div class="w-full bg-gray-700 rounded-full h-3">
+                                    <div class="bg-blue-400 h-3 rounded-full" style="width: 60%"></div>
+                                </div>
+                                <p class="text-sm text-blue-200 mt-2">Keng qamrovli mobil ilova (iOS/Android) yaratish va back-end infrastrukturani kuchaytirish.</p>
+                            </div>
+                            
+                            <!-- Progress bar 2: Marketing -->
+                            <div>
+                                <div class="flex justify-between text-sm mb-2">
+                                    <span class="text-blue-100 font-medium">Marketing va Mijoz Jalb Qilish</span>
+                                    <span class="font-bold text-white">40% ($20K)</span>
+                                </div>
+                                <div class="w-full bg-gray-700 rounded-full h-3">
+                                    <div class="bg-brand-orange h-3 rounded-full" style="width: 40%"></div>
+                                </div>
+                                <p class="text-sm text-blue-200 mt-2">Dastlabki foydalanuvchilarni platformaga olib kirish (SMM, reklama) va sotuvchilar tarmog'ini kengaytirish.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Right: Contact -->
+                    <div class="bg-white text-gray-800 p-10 rounded-2xl shadow-2xl">
+                        <h3 class="text-3xl font-bold mb-4 text-brand-blue">Biz bilan bog'lanish</h3>
+                        <p class="text-gray-600 mb-8 text-lg">BuildGo loyihasining ilk investorlaridan biriga aylaning va O'zbekiston bozorini raqamlashtirishda ishtirok eting.</p>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 bg-blue-50 text-brand-blue rounded-full flex items-center justify-center text-xl mr-4"><i class="fa-solid fa-phone"></i></div>
+                                <div>
+                                    <p class="text-sm text-gray-500 uppercase tracking-wider font-semibold">Telefon</p>
+                                    <p class="text-xl font-bold">+998 99 078 64 10</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 bg-blue-50 text-brand-blue rounded-full flex items-center justify-center text-xl mr-4"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <p class="text-sm text-gray-500 uppercase tracking-wider font-semibold">Email</p>
+                                    <p class="text-xl font-bold">nexusinx00@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 bg-orange-50 text-brand-orange rounded-full flex items-center justify-center text-xl mr-4"><i class="fa-brands fa-telegram"></i></div>
+                                <div>
+                                    <p class="text-sm text-gray-500 uppercase tracking-wider font-semibold">Telegram</p>
+                                    <p class="text-xl font-bold">@rijol_0501</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Controls -->
+    <div class="fixed bottom-6 right-8 flex gap-4 z-50">
+        <button id="prevBtn" class="w-12 h-12 rounded-full bg-white shadow-lg flex items-center justify-center text-gray-700 hover:bg-gray-100 hover:text-brand-blue transition focus:outline-none disabled:opacity-50">
+            <i class="fa-solid fa-chevron-left text-xl"></i>
+        </button>
+        <button id="nextBtn" class="w-12 h-12 rounded-full bg-brand-blue shadow-lg flex items-center justify-center text-white hover:bg-blue-800 transition focus:outline-none">
+            <i class="fa-solid fa-chevron-right text-xl"></i>
+        </button>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const slides = document.querySelectorAll('.slide');
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            const progressBar = document.getElementById('progress-bar');
+            let currentSlide = 0;
+
+            function updateSlide() {
+                // Hide all slides
+                slides.forEach(slide => {
+                    slide.classList.remove('active');
+                });
+                
+                // Show current slide
+                slides[currentSlide].classList.add('active');
+                
+                // Update progress bar
+                const progress = ((currentSlide + 1) / slides.length) * 100;
+                progressBar.style.width = `${progress}%`;
+                
+                // Update buttons
+                prevBtn.disabled = currentSlide === 0;
+                nextBtn.disabled = currentSlide === slides.length - 1;
+            }
+
+            nextBtn.addEventListener('click', () => {
+                if (currentSlide < slides.length - 1) {
+                    currentSlide++;
+                    updateSlide();
+                }
+            });
+
+            prevBtn.addEventListener('click', () => {
+                if (currentSlide > 0) {
+                    currentSlide--;
+                    updateSlide();
+                }
+            });
+
+            // Keyboard navigation
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowRight' || e.key === ' ') {
+                    if (currentSlide < slides.length - 1) {
+                        currentSlide++;
+                        updateSlide();
+                    }
+                } else if (e.key === 'ArrowLeft') {
+                    if (currentSlide > 0) {
+                        currentSlide--;
+                        updateSlide();
+                    }
+                }
+            });
+
+            // Init
+            updateSlide();
+        });
+    </script>
+</body>
+</html>
